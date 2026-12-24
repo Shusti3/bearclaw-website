@@ -50,7 +50,7 @@ html:not(.live) #top .back .beat:first-child{padding-top:120px}.cap+.actions{mar
 @media screen{
 .live .still{display:none}
 .live #world{display:block;position:fixed;inset:0;width:100vw;height:100vh;height:100lvh;z-index:2;pointer-events:none}
-.live .act{display:grid;height:calc(100svh + (var(--n) - 1)*120svh + 70svh)}
+.live .act{display:grid;height:calc(100svh + (var(--n) - 1)*92svh + 50svh)}
 .live .back,.live .front{display:block;grid-area:1/1;position:sticky;top:0;height:100svh;overflow:hidden}
 .live .back{z-index:1}.live .front{z-index:3;pointer-events:none}.live .front a{pointer-events:auto}
 .live .beat{position:absolute;inset:0;padding:0;display:block}
