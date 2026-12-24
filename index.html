@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>BearClaw | The loyalty layer for AI shopping agents</title>
+<meta name="claude:search" content="Company website for BearClaw, the loyalty layer for AI shopping agents. A 3D donut and one hundred sprinkles rebuild themselves into numbers and a crown as you scroll, over giant type and floods of pink, yellow, blue and purple. Ends with a contact form.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Your customers are loyal. Their AI agents aren't. BearClaw is the loyalty layer for AI shopping agents.">
+<link rel="canonical" href="https://bearclaw.club/">
+<meta name="theme-color" content="#FD44A5">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Your customers are loyal. Their AI agents aren't.">
+<meta property="og:description" content="BearClaw is the loyalty layer for AI shopping agents.">
+<meta property="og:url" content="https://bearclaw.club/">
+<meta property="og:image" content="https://bearclaw.club/assets/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preload" href="assets/anton.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/donut.bin" as="fetch" crossorigin>
+<link rel="stylesheet" href="assets/home.css">
+<script>
+// The 3D story needs WebGL and motion. Without them the page is a normal page.
+try { if (!matchMedia('(prefers-reduced-motion: reduce)').matches && document.createElement('canvas').getContext('webgl2')) document.documentElement.className = 'live'; } catch (e) {}
+</script>
+</head>
+<body>
+<a class="skip" href="#numbers">Skip the intro</a>
+<header class="hud">
+  <a class="mark" href="#top" aria-label="BearClaw, top of page"></a>
+  <a class="btn small" href="#contact">Talk to us</a>
+</header>
+<nav class="rail" aria-label="Chapters">
+  <a href="#top"><span>Start</span></a>
+  <a href="#numbers"><span>Loyalty in numbers</span></a>
+  <a href="#retention"><span>Retention</span></a>
+  <a href="#place"><span>One store</span></a>
+  <a href="#royalty"><span>Retention royalty</span></a>
+  <a href="#talk"><span>The agentic era</span></a>
+  <a href="#contact"><span>Talk to us</span></a>
+</nav>
+<canvas id="world" aria-hidden="true"></canvas>
+<main id="main">
+<section class="act" id="top" data-scenes="hello away" style="--n:2">
+  <div class="back">
+    <div class="beat pink" style="order:0"><h1 class="giant left" style="--ch:15.4;--cm:9.4;--lm:3"><span class="l"><span>Your</span> <span>customers</span></span> <span class="l"><span>are</span> <span>loyal.</span></span></h1></div>
+    <div class="beat ink" style="order:2"><p class="giant left" style="--ch:15;--cm:8.6;--lm:3"><span class="l"><span>Their</span> <span>AI</span> <span>agents</span></span> <span class="l"><span>aren’t.</span></span></p></div>
+  </div>
+  <div class="front">
+    <div class="beat pink split" style="order:1"><p class="lead">BearClaw is the loyalty layer for AI shopping agents.</p><img class="still" src="assets/claw.webp" alt="" width="604" height="598"></div>
+    <div class="beat ink split" style="order:3"><div class="chat solo"><p class="say">Reorder my usual.</p><p class="say agent"><b>AI agent</b> Done. I found it cheaper at another store.</p></div></div>
+  </div>
+</section>
+
+<section class="act" id="numbers" data-scenes="n20 n25 n1 n0" style="--n:4">
+  <div class="back">
+    <div class="beat light" style="order:0"></div>
+    <div class="beat pink" style="order:2"></div>
+    <div class="beat blue" style="order:4"></div>
+    <div class="beat yellow" style="order:6"></div>
+  </div>
+  <div class="front">
+    <div class="beat light data" style="order:1"><p class="num"><span>20%</span></p><h2>People are loyal</h2><div class="fact"><p>For you to leave your favorite store, another one would have to be about 20% cheaper.</p></div></div>
+    <div class="beat pink data" style="order:3"><p class="num"><span>2.5%</span></p><h2>Agents switch for almost nothing</h2><div class="fact"><p>For an AI agent, 2.5% cheaper is enough. Humans are far more loyal.</p></div></div>
+    <div class="beat blue data" style="order:5"><p class="num"><span>$1</span></p><h2>One dollar more, and you’re off the list</h2><div class="fact"><p>A price gap your customer would never notice can cost you the order.</p></div></div>
+    <div class="beat yellow data" style="order:7"><p class="num"><span>0/22</span></p><h2>Your loyalty program is missing from the conversation</h2><div class="fact"><p>In a Black Friday test, AI agents placed 22 orders. Not one used the shopper’s loyalty account.</p></div></div>
+  </div>
+</section>
+
+<section class="act" id="retention" data-scenes="once twelve" style="--n:2">
+  <div class="back">
+    <div class="beat ink" style="order:0"><h2 class="giant" style="--ch:15;--cm:10.6;--lm:4;--foot:38svh;--fm:50svh"><span class="l"><span>Agents</span> <span>have</span></span> <span class="l"><span>zero</span> <span>retention.</span></span></h2></div>
+    <div class="beat light" style="order:2"><h2 class="giant" style="--ch:17;--cm:12.4;--foot:42svh;--lm:3;--fm:50svh"><span class="l"><span>Loyalty</span> <span>programs</span></span> <span class="l"><span>are</span> <span>retention.</span></span></h2></div>
+  </div>
+  <div class="front">
+    <div class="beat ink" style="order:1"><p class="cap">An AI agent starts from zero on every order.</p></div>
+    <div class="beat light" style="order:3"><p class="cap">Members come back. That is where customer lifetime value is built.</p></div>
+  </div>
+</section>
+
+<section class="act" id="place" data-scenes="web shortlist pick" style="--n:3">
+  <div class="back">
+    <div class="beat ink" style="order:0"><h2 class="giant" style="--ch:13;--cm:5.6"><span class="l"><span>The</span> <span>open</span> <span>web</span></span></h2></div>
+    <div class="beat ink" style="order:2"><h2 class="giant top" style="--ch:13.6;--cm:9.6;--ln:1;--lm:2"><span class="l"><span>The</span> <span>shortlist</span></span></h2></div>
+    <div class="beat pink" style="order:4"><h2 class="giant right" style="--ch:14;--cm:7.4;--lm:4;--fm:50svh"><span class="l"><span>One</span> <span>store.</span></span> <span class="l"><span>Is</span> <span>it</span> <span>yours?</span></span></h2></div>
+  </div>
+  <div class="front">
+    <div class="beat ink" style="order:1"><p class="cap">Every store an AI agent can find.</p></div>
+    <div class="beat ink" style="order:3"><p class="cap">The few it compares. Generative engine optimization (GEO) helps you get here.</p></div>
+    <div class="beat pink" style="order:5"><p class="cap">The agent buys from one.</p></div>
+  </div>
+</section>
+
+<section class="act" id="royalty" data-scenes="crown" style="--n:1">
+  <div class="back">
+    <div class="beat purple" style="order:0"><h2 class="giant top" style="--ch:20;--cm:10.4;--ln:1;--lm:2"><span class="l"><span>Retention</span> <span>royalty.</span></span></h2></div>
+  </div>
+  <div class="front">
+    <div class="beat purple pair" style="order:1"><div class="cap"><h3>Be found</h3><p>Acquisition. GEO helps new customers find you.</p></div><div class="cap"><h3>Be chosen</h3><p>Retention. BearClaw helps you grow their lifetime value.</p></div></div>
+  </div>
+</section>
+
+<section class="act" id="talk" data-scenes="goodbye" style="--n:1">
+  <div class="back">
+    <div class="beat pink" style="order:0"><h2 class="giant left" style="--ch:16.6;--cm:11.4;--lm:3;--fm:50svh"><span class="l"><span>Loyalty</span> <span>in</span> <span>the</span></span> <span class="l"><span>agentic</span> <span>era.</span></span></h2></div>
+  </div>
+  <div class="front">
+    <div class="beat pink split" style="order:1"><div><p class="cap">Run a loyalty program? We would like to hear from you.</p><p class="actions"><a class="btn" href="#contact">Talk to us</a></p></div></div>
+  </div>
+</section>
+
+<section class="flow ink" id="contact" data-scenes="aside">
+  <div class="wrap contact">
+    <div><h2 class="huge">Talk to us</h2><p class="intro">Your message goes straight to both founders.</p></div>
+    <form id="form" method="post" target="_blank" action="https://docs.google.com/forms/d/e/1FAIpQLSeFn6dekpauKyvtWG4qY6fWELvq1p2PpRNlncRMBr7iA10OVg/formResponse">
+      <label for="f-name">Name</label><input id="f-name" name="entry.1963787147" autocomplete="name" maxlength="120" required>
+      <label for="f-mail">Work email</label><input id="f-mail" name="entry.393390375" type="email" autocomplete="email" maxlength="160" required>
+      <label for="f-company">Company</label><input id="f-company" name="entry.1785481579" autocomplete="organization" maxlength="160" required>
+      <label for="f-text">Message <small>(optional)</small></label><textarea id="f-text" name="entry.1385160548" rows="4" maxlength="4000"></textarea>
+      <p class="trap" aria-hidden="true"><label for="f-site">Leave this empty</label><input id="f-site" tabindex="-1" autocomplete="off"></p>
+      <button class="btn" type="submit">Send message</button>
+      <p class="fine">We use your details only to answer you. See the <a href="privacy/">privacy policy</a>.</p>
+      <p class="status" id="status" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+<footer>
+  <a class="mark" href="#top" aria-label="BearClaw, back to top"></a>
+  <nav aria-label="Footer"><a href="terms/">Terms of use</a><a href="privacy/">Privacy policy</a></nav>
+  <p>© 2026 BearClaw. All rights reserved.</p>
+</footer>
+<script type="module" src="assets/home.js"></script>
+</body>
+</html>
