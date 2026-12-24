@@ -94,7 +94,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:6px 26px}footer nav a{padding:10px 0}
 :root{--bar:calc(100lvh - 100svh)}
 .live .act{height:calc(100svh + var(--bar) + (var(--n) - 1)*min(88svh,780px) + min(46svh,420px))}.live .back,.live .front{height:calc(100svh + var(--bar))}
 .hud{padding:12px var(--gut)}.mark{width:118px}.hud .btn.small{min-height:44px;padding:0 18px}
-.giant,.giant.mid,.giant.long{font-size:min(var(--m,16.3)*1vw,var(--c,9.8)*1svh);line-height:1.06}
+.giant,.giant.mid,.giant.long{font-size:min(var(--m,16.3)*var(--w,1vw),var(--c,9.8)*1svh);line-height:1.06}
 .giant .l>span{white-space:nowrap}.giant .l{white-space:normal}.giant .l.on,.giant .l.on+.l{display:inline}
 .live .giant{inset:clamp(70px,11.4svh,104px) var(--gut) auto}
 .lead,.cap{font-size:clamp(18px,min(5vw,2.9svh),28px);line-height:1.34;max-width:22em}
