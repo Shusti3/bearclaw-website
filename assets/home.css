@@ -88,14 +88,15 @@ footer{position:relative;z-index:3;display:flex;flex-wrap:wrap;gap:16px 36px;jus
 footer nav{display:flex;flex-wrap:wrap;gap:6px 26px}footer nav a{padding:10px 0}
 
 @media (max-width:820px){
-.giant{font-size:min(16.4vw,11svh)}.giant.mid{font-size:min(13.4vw,9.4svh)}.giant.long{font-size:min(11.6vw,8svh)}.giant.center{font-size:min(17vw,11svh)}
+.giant{font-size:min(16.4vw,8.8svh)}.giant.mid{font-size:min(13.4vw,7.6svh)}.giant.long{font-size:min(11.6vw,6.6svh)}.giant.center{font-size:min(17vw,8.8svh)}
 .giant .l{white-space:normal}.live .giant{inset:84px var(--gut) auto}
 .live .front .beat{flex-direction:column;align-items:flex-start;gap:14px;right:var(--gut)}
 .live .front .beat .chat{align-self:stretch}
-.lead,.cap{font-size:19px}.say{padding:12px 16px}
-.row b,.tally{font-size:min(19vw,12svh)}.live .row{display:block;right:var(--gut)}.live .r1{top:30svh}.live .r2{top:66svh}
-.live .row p{padding:0;font-size:18px}.live .r1 p{margin-top:15svh}.live .r2 p{margin-top:6px}
+.lead,.cap{font-size:clamp(19px,2.6vw,22px)}.say{padding:12px 16px}
+.row b,.tally{font-size:min(19vw,10svh)}.live .row{display:block;right:var(--gut)}.live .r1{top:30svh}.live .r2{top:69svh}
+.live .row p{padding:0;font-size:18px}.live .r1 p{margin-top:17.5svh}.live .r2 p{margin-top:2.6svh}
 .contact{grid-template-columns:minmax(0,1fr)}
 .live .front .beat.pair{flex-direction:row;gap:16px}.pair .cap{flex:1 1 0}.pair .cap,.pair .cap p{font-size:16px}
 }
 @media (min-width:821px) and (max-height:620px){.lead,.cap{font-size:17px}}
+@media (max-width:820px) and (max-height:700px){.live .giant{inset:72px var(--gut) auto}.giant{font-size:min(16vw,7.6svh)}.giant.mid{font-size:min(13vw,6.8svh)}.giant.long{font-size:min(11.4vw,5.6svh)}.live .lead,.live .cap{font-size:17px}}
